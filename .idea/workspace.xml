@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2b6bbf96-cf8c-4ec1-875c-7e79994878bf" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="360q5yc81Xgj1CSycNFgRljs8yM" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.CorrectnessTests.executor": "Run",
+    "JUnit.CorrectnessTests.testBasic.executor": "Run",
+    "JUnit.ParserTests.executor": "Run",
+    "JUnit.RandomTests.bigRandomProgramNullOracle.executor": "Run",
+    "JUnit.RandomTests.bigRandomProgramRandomOracle.executor": "Run",
+    "JUnit.RandomTests.differentNWorkerTest.executor": "Run",
+    "JUnit.RandomTests.differentNWorkerTest.repetition 5 of 10.executor": "Run",
+    "JUnit.RandomTests.executor": "Run",
+    "JUnit.RandomTests.smallRandomProgramNullOracle.repetition 1 of 100.executor": "Debug",
+    "JUnit.RandomTests.smallRandomProgramNullOracle.repetition 295 of 1000.executor": "Run",
+    "JUnit.RandomTests.smallRandomProgramRandomOracle.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "SHELLCHECK.PATH": "/Users/chox/Library/Application Support/JetBrains/IntelliJIdea2024.2/plugins/Shell Script/shellcheck",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/chox/Documents/Studia/4_rok/1_semestr/PW/PW_projekty/Datalog",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "two.files.diff.last.used.file": "/Users/chox/Documents/Studia/4_rok/1_semestr/PW/PW_projekty/Datalog/src/main/java/cp2025/engine/ParallelDeriver.java",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="JUnit.RandomTests.bigRandomProgramRandomOracle">
+    <configuration name="CorrectnessTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="zadanie-java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cp2025.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cp2025" />
+      <option name="MAIN_CLASS_NAME" value="cp2025.CorrectnessTests" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RandomTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="zadanie-java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cp2025.random_tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cp2025.random_tests" />
+      <option name="MAIN_CLASS_NAME" value="cp2025.random_tests.RandomTests" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RandomTests.bigRandomProgramRandomOracle" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="zadanie-java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cp2025.random_tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cp2025.random_tests" />
+      <option name="MAIN_CLASS_NAME" value="cp2025.random_tests.RandomTests" />
+      <option name="METHOD_NAME" value="bigRandomProgramRandomOracle(org.junit.jupiter.api.RepetitionInfo)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RandomTests.differentNWorkerTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="zadanie-java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cp2025.random_tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cp2025.random_tests" />
+      <option name="MAIN_CLASS_NAME" value="cp2025.random_tests.RandomTests" />
+      <option name="METHOD_NAME" value="differentNWorkerTest(org.junit.jupiter.api.RepetitionInfo)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RandomTests.differentNWorkerTest.repetition 5 of 10" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="zadanie-java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cp2025.random_tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cp2025.random_tests" />
+      <option name="MAIN_CLASS_NAME" value="cp2025.random_tests.RandomTests" />
+      <option name="METHOD_NAME" value="differentNWorkerTest(org.junit.jupiter.api.RepetitionInfo)" />
+      <option name="TEST_OBJECT" value="uniqueId" />
+      <uniqueIds>
+        <uniqueId value="[engine:junit-jupiter]/[class:cp2025.random_tests.RandomTests]/[test-template:differentNWorkerTest(org.junit.jupiter.api.RepetitionInfo)]/[test-template-invocation:#5]" />
+      </uniqueIds>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.RandomTests" />
+        <item itemvalue="JUnit.RandomTests.bigRandomProgramRandomOracle" />
+        <item itemvalue="JUnit.CorrectnessTests" />
+        <item itemvalue="JUnit.RandomTests.differentNWorkerTest.repetition 5 of 10" />
+        <item itemvalue="JUnit.RandomTests.differentNWorkerTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2b6bbf96-cf8c-4ec1-875c-7e79994878bf" name="Changes" comment="" />
+      <created>1764153656298</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764153656298</updated>
+      <workItem from="1764153657624" duration="1916000" />
+      <workItem from="1764194441609" duration="57984000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/cp2025/CorrectnessTests.java</url>
+          <line>21</line>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

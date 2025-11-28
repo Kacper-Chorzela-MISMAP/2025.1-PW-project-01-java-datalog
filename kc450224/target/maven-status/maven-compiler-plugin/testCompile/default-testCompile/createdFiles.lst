@@ -1,0 +1,12 @@
+cp2025/random_tests/RandomTests.class
+cp2025/random_tests/randomizer/RAtomWithVariables.class
+cp2025/random_tests/randomizer/RandomSleepOracle.class
+cp2025/random_tests/randomizer/RConstants.class
+cp2025/random_tests/randomizer/ROracle.class
+cp2025/random_tests/randomizer/SeededRandom.class
+cp2025/ParserTests.class
+cp2025/random_tests/randomizer/RRule.class
+cp2025/CorrectnessTests.class
+cp2025/random_tests/randomizer/RProgram.class
+cp2025/random_tests/randomizer/RAtom.class
+cp2025/random_tests/randomizer/RPredicate.class

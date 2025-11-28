@@ -1,0 +1,1175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="cp2025.CorrectnessTests" time="0.221" tests="27" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="23"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/chox/Documents/Studia/4_rok/1_semestr/PW/PW_projekty/Datalog/target/test-classes:/Users/chox/Documents/Studia/4_rok/1_semestr/PW/PW_projekty/Datalog/target/classes:/Users/chox/.m2/repository/org/junit/jupiter/junit-jupiter/6.0.0/junit-jupiter-6.0.0.jar:/Users/chox/.m2/repository/org/junit/jupiter/junit-jupiter-params/6.0.0/junit-jupiter-params-6.0.0.jar:/Users/chox/.m2/repository/org/junit/jupiter/junit-jupiter-engine/6.0.0/junit-jupiter-engine-6.0.0.jar:/Users/chox/.m2/repository/org/junit/platform/junit-platform-engine/6.0.0/junit-platform-engine-6.0.0.jar:/Users/chox/.m2/repository/org/antlr/antlr4-runtime/4.13.1/antlr4-runtime-4.13.1.jar:/Users/chox/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/chox/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/chox/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/chox/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/chox/.m2/repository/org/junit/jupiter/junit-jupiter-api/6.0.0/junit-jupiter-api-6.0.0.jar:/Users/chox/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/chox/.m2/repository/org/junit/platform/junit-platform-commons/6.0.0/junit-platform-commons-6.0.0.jar:/Users/chox/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/chox/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/chox/.m2/repository/org/jetbrains/annotations/26.0.2-1/annotations-26.0.2-1.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="23"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="PL"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/23.0.2/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/chox/Documents/Studia/4_rok/1_semestr/PW/PW_projekty/Datalog/target/surefire/surefirebooter-20251128220257800_3.jar /Users/chox/Documents/Studia/4_rok/1_semestr/PW/PW_projekty/Datalog/target/surefire 2025-11-28T22-02-57_747-jvmRun1 surefire-20251128220257800_1tmp surefire_0-20251128220257800_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/chox/Documents/Studia/4_rok/1_semestr/PW/PW_projekty/Datalog/target/test-classes:/Users/chox/Documents/Studia/4_rok/1_semestr/PW/PW_projekty/Datalog/target/classes:/Users/chox/.m2/repository/org/junit/jupiter/junit-jupiter/6.0.0/junit-jupiter-6.0.0.jar:/Users/chox/.m2/repository/org/junit/jupiter/junit-jupiter-params/6.0.0/junit-jupiter-params-6.0.0.jar:/Users/chox/.m2/repository/org/junit/jupiter/junit-jupiter-engine/6.0.0/junit-jupiter-engine-6.0.0.jar:/Users/chox/.m2/repository/org/junit/platform/junit-platform-engine/6.0.0/junit-platform-engine-6.0.0.jar:/Users/chox/.m2/repository/org/antlr/antlr4-runtime/4.13.1/antlr4-runtime-4.13.1.jar:/Users/chox/.m2/repository/org/testng/testng/7.9.0/testng-7.9.0.jar:/Users/chox/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/chox/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/chox/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/chox/.m2/repository/org/junit/jupiter/junit-jupiter-api/6.0.0/junit-jupiter-api-6.0.0.jar:/Users/chox/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/chox/.m2/repository/org/junit/platform/junit-platform-commons/6.0.0/junit-platform-commons-6.0.0.jar:/Users/chox/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/chox/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/chox/.m2/repository/org/jetbrains/annotations/26.0.2-1/annotations-26.0.2-1.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/chox"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/23.0.2/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/chox/Documents/Studia/4_rok/1_semestr/PW/PW_projekty/Datalog"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/chox/Documents/Studia/4_rok/1_semestr/PW/PW_projekty/Datalog/target/surefire/surefirebooter-20251128220257800_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="23.0.2"/>
+    <property name="user.name" value="chox"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.0.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/chox/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/kb/3jqrfg_91312qsz97b4mj_p40000gn/T/"/>
+    <property name="java.version" value="23.0.2"/>
+    <property name="user.dir" value="/Users/chox/Documents/Studia/4_rok/1_semestr/PW/PW_projekty/Datalog"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/chox/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="23.0.2"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="67.0"/>
+  </properties>
+  <testcase name="testBasic" classname="cp2025.CorrectnessTests" time="0.056">
+    <system-out><![CDATA[[pool-2-thread-2] START deriving blue(a)
+[pool-2-thread-1] START deriving blue(b)
+[pool-2-thread-2] DERIVING new statement blue(a)
+[pool-2-thread-1] DERIVING new statement blue(b)
+[pool-2-thread-1] DERIVED blue(b) = true
+[pool-2-thread-2] DERIVED blue(a) = false
+[pool-2-thread-2] TOP-LEVEL marking failed: [blue(a)]
+pool-2-thread-1 COMPLETING blue(b) = true, interrupting 1 threads: [Thread[#29,pool-2-thread-1,5,main]]
+pool-2-thread-2 COMPLETING blue(a) = false, interrupting 1 threads: [Thread[#30,pool-2-thread-2,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[1]" classname="cp2025.CorrectnessTests" time="0.008">
+    <system-out><![CDATA[[pool-3-thread-1] START deriving blue(b)
+[pool-3-thread-1] DERIVING new statement blue(b)
+[pool-3-thread-1] DERIVED blue(b) = true
+pool-3-thread-1 COMPLETING blue(b) = true, interrupting 1 threads: [Thread[#31,pool-3-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[2]" classname="cp2025.CorrectnessTests" time="0.002">
+    <system-out><![CDATA[[pool-4-thread-1] START deriving blue(b)
+[pool-4-thread-1] DERIVING new statement blue(b)
+[pool-4-thread-1] DERIVED blue(b) = true
+pool-4-thread-1 COMPLETING blue(b) = true, interrupting 1 threads: [Thread[#32,pool-4-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[3]" classname="cp2025.CorrectnessTests" time="0.002">
+    <system-out><![CDATA[[pool-5-thread-1] START deriving red(a)
+[pool-5-thread-1] DERIVING new statement red(a)
+[pool-5-thread-2] START deriving blue(b)
+[pool-5-thread-2] DERIVING new statement blue(b)
+[pool-5-thread-1] DERIVED red(a) = true
+[pool-5-thread-2] DERIVED blue(b) = true
+pool-5-thread-1 COMPLETING red(a) = true, interrupting 1 threads: [Thread[#33,pool-5-thread-1,5,main]]
+pool-5-thread-2 COMPLETING blue(b) = true, interrupting 1 threads: [Thread[#34,pool-5-thread-2,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[4]" classname="cp2025.CorrectnessTests" time="0.003">
+    <system-out><![CDATA[[pool-6-thread-1] START deriving red(a)
+[pool-6-thread-1] DERIVING new statement red(a)
+[pool-6-thread-3] START deriving red(b)
+[pool-6-thread-2] START deriving blue(b)
+[pool-6-thread-4] START deriving blue(a)
+[pool-6-thread-3] DERIVING new statement red(b)
+[pool-6-thread-2] DERIVING new statement blue(b)
+[pool-6-thread-1] DERIVED red(a) = true
+[pool-6-thread-4] DERIVING new statement blue(a)
+pool-6-thread-1 COMPLETING red(a) = true, interrupting 1 threads: [Thread[#35,pool-6-thread-1,5,main]]
+[pool-6-thread-4] DERIVED blue(a) = false
+[pool-6-thread-3] DERIVED red(b) = true
+[pool-6-thread-4] TOP-LEVEL marking failed: [blue(a)]
+[pool-6-thread-2] DERIVED blue(b) = true
+pool-6-thread-2 COMPLETING blue(b) = true, interrupting 1 threads: [Thread[#36,pool-6-thread-2,5,main]]
+pool-6-thread-4 COMPLETING blue(a) = false, interrupting 1 threads: [Thread[#38,pool-6-thread-4,5,main]]
+pool-6-thread-3 COMPLETING red(b) = true, interrupting 1 threads: [Thread[#37,pool-6-thread-3,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[5]" classname="cp2025.CorrectnessTests" time="0.003">
+    <system-out><![CDATA[[pool-7-thread-1] START deriving red(a)
+[pool-7-thread-1] DERIVING new statement red(a)
+[pool-7-thread-1] DERIVED red(a) = true
+pool-7-thread-1 COMPLETING red(a) = true, interrupting 1 threads: [Thread[#39,pool-7-thread-1,5,main]]
+[pool-7-thread-2] START deriving blue(b)
+[pool-7-thread-2] DERIVING new statement blue(b)
+[pool-7-thread-2] DERIVED blue(b) = true
+pool-7-thread-2 COMPLETING blue(b) = true, interrupting 1 threads: [Thread[#40,pool-7-thread-2,5,main]]
+[pool-7-thread-3] START deriving red(b)
+[pool-7-thread-3] DERIVING new statement red(b)
+[pool-7-thread-3] DERIVED red(b) = true
+pool-7-thread-3 COMPLETING red(b) = true, interrupting 1 threads: [Thread[#41,pool-7-thread-3,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[6]" classname="cp2025.CorrectnessTests" time="0.002">
+    <system-out><![CDATA[[pool-8-thread-1] START deriving blue(a)
+[pool-8-thread-1] DERIVING new statement blue(a)
+[pool-8-thread-1] DERIVED blue(a) = false
+[pool-8-thread-1] TOP-LEVEL marking failed: [blue(a)]
+pool-8-thread-1 COMPLETING blue(a) = false, interrupting 1 threads: [Thread[#42,pool-8-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[7]" classname="cp2025.CorrectnessTests" time="0.003">
+    <system-out><![CDATA[[pool-9-thread-1] START deriving red(a, b)
+[pool-9-thread-1] DERIVING new statement red(a, b)
+[pool-9-thread-2] START deriving red(a, a)
+[pool-9-thread-2] DERIVING new statement red(a, a)
+[pool-9-thread-2] DERIVED red(a, a) = true
+[pool-9-thread-1] DERIVED red(a, b) = true
+pool-9-thread-2 COMPLETING red(a, a) = true, interrupting 1 threads: [Thread[#44,pool-9-thread-2,5,main]]
+pool-9-thread-1 COMPLETING red(a, b) = true, interrupting 1 threads: [Thread[#43,pool-9-thread-1,5,main]]
+[pool-9-thread-3] START deriving red(b, b)
+[pool-9-thread-4] START deriving red(b, a)
+[pool-9-thread-3] DERIVING new statement red(b, b)
+[pool-9-thread-4] DERIVING new statement red(b, a)
+[pool-9-thread-4] DERIVED red(b, a) = true
+[pool-9-thread-3] DERIVED red(b, b) = true
+pool-9-thread-4 COMPLETING red(b, a) = true, interrupting 1 threads: [Thread[#46,pool-9-thread-4,5,main]]
+pool-9-thread-3 COMPLETING red(b, b) = true, interrupting 1 threads: [Thread[#45,pool-9-thread-3,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[8]" classname="cp2025.CorrectnessTests" time="0.003">
+    <system-out><![CDATA[[pool-10-thread-2] START deriving red(a, a)
+[pool-10-thread-1] START deriving red(a, b)
+[pool-10-thread-2] DERIVING new statement red(a, a)
+[pool-10-thread-1] DERIVING new statement red(a, b)
+[pool-10-thread-3] START deriving red(b, b)
+[pool-10-thread-3] DERIVING new statement red(b, b)
+[pool-10-thread-2] DERIVED red(a, a) = false
+[pool-10-thread-2] TOP-LEVEL marking failed: [red(a, a)]
+[pool-10-thread-4] START deriving red(b, a)
+pool-10-thread-2 COMPLETING red(a, a) = false, interrupting 1 threads: [Thread[#48,pool-10-thread-2,5,main]]
+[pool-10-thread-3] DERIVED red(b, b) = true
+[pool-10-thread-4] DERIVING new statement red(b, a)
+[pool-10-thread-1] DERIVED red(a, b) = true
+[pool-10-thread-4] DERIVED red(b, a) = false
+pool-10-thread-3 COMPLETING red(b, b) = true, interrupting 1 threads: [Thread[#49,pool-10-thread-3,5,main]]
+[pool-10-thread-4] TOP-LEVEL marking failed: [red(b, a)]
+pool-10-thread-1 COMPLETING red(a, b) = true, interrupting 1 threads: [Thread[#47,pool-10-thread-1,5,main]]
+pool-10-thread-4 COMPLETING red(b, a) = false, interrupting 1 threads: [Thread[#50,pool-10-thread-4,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[9]" classname="cp2025.CorrectnessTests" time="0.003">
+    <system-out><![CDATA[[pool-11-thread-1] START deriving red(a, b)
+[pool-11-thread-1] DERIVING new statement red(a, b)
+[pool-11-thread-1] DERIVED red(a, b) = false
+[pool-11-thread-1] TOP-LEVEL marking failed: [red(a, b)]
+pool-11-thread-1 COMPLETING red(a, b) = false, interrupting 1 threads: [Thread[#51,pool-11-thread-1,5,main]]
+[pool-11-thread-2] START deriving red(a, a)
+[pool-11-thread-2] DERIVING new statement red(a, a)
+[pool-11-thread-2] DERIVED red(a, a) = false
+[pool-11-thread-2] TOP-LEVEL marking failed: [red(a, a)]
+pool-11-thread-2 COMPLETING red(a, a) = false, interrupting 1 threads: [Thread[#52,pool-11-thread-2,5,main]]
+[pool-11-thread-3] START deriving red(b, b)
+[pool-11-thread-3] DERIVING new statement red(b, b)
+[pool-11-thread-3] DERIVED red(b, b) = true
+pool-11-thread-3 COMPLETING red(b, b) = true, interrupting 1 threads: [Thread[#53,pool-11-thread-3,5,main]]
+[pool-11-thread-4] START deriving red(b, a)
+[pool-11-thread-4] DERIVING new statement red(b, a)
+[pool-11-thread-4] DERIVED red(b, a) = true
+pool-11-thread-4 COMPLETING red(b, a) = true, interrupting 1 threads: [Thread[#54,pool-11-thread-4,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[10]" classname="cp2025.CorrectnessTests" time="0.005">
+    <system-out><![CDATA[[pool-12-thread-1] START deriving red(a, b)
+[pool-12-thread-2] START deriving red(a, a)
+[pool-12-thread-1] DERIVING new statement red(a, b)
+[pool-12-thread-2] DERIVING new statement red(a, a)
+[pool-12-thread-3] START deriving red(b, b)
+[pool-12-thread-3] DERIVING new statement red(b, b)
+[pool-12-thread-4] START deriving red(b, a)
+[pool-12-thread-4] DERIVING new statement red(b, a)
+[pool-12-thread-1] START deriving blue(a)
+[pool-12-thread-4] START deriving blue(b)
+[pool-12-thread-4] DERIVING new statement blue(b)
+[pool-12-thread-1] DERIVING new statement blue(a)
+[pool-12-thread-4] DERIVED blue(b) = false
+[pool-12-thread-1] DERIVED blue(a) = true
+[pool-12-thread-4] DERIVED red(b, a) = false
+[pool-12-thread-4] TOP-LEVEL marking failed: [blue(b), red(b, a)]
+pool-12-thread-1 COMPLETING blue(a) = true, interrupting 1 threads: [Thread[#55,pool-12-thread-1,5,main]]
+pool-12-thread-4 COMPLETING blue(b) = false, interrupting 0 threads: []
+pool-12-thread-4 COMPLETING red(b, a) = false, interrupting 1 threads: [Thread[#58,pool-12-thread-4,5,main]]
+[pool-12-thread-1] START deriving blue(b)
+[pool-12-thread-2] START deriving blue(a)
+[pool-12-thread-3] START deriving blue(b)
+[pool-12-thread-1] CACHED result for blue(b) = false
+[pool-12-thread-1] DERIVED red(a, b) = false
+[pool-12-thread-1] TOP-LEVEL marking failed: [red(a, b)]
+pool-12-thread-1 COMPLETING red(a, b) = false, interrupting 1 threads: [Thread[#55,pool-12-thread-1,5,main]]
+[pool-12-thread-2] CACHED result for blue(a) = true
+[pool-12-thread-3] CACHED result for blue(b) = false
+[pool-12-thread-2] START deriving blue(a)
+[pool-12-thread-2] CACHED result for blue(a) = true
+[pool-12-thread-2] DERIVED red(a, a) = true
+pool-12-thread-2 COMPLETING red(a, a) = true, interrupting 1 threads: [Thread[#56,pool-12-thread-2,5,main]]
+[pool-12-thread-3] DERIVED red(b, b) = false
+[pool-12-thread-3] TOP-LEVEL marking failed: [red(b, b)]
+pool-12-thread-3 COMPLETING red(b, b) = false, interrupting 1 threads: [Thread[#57,pool-12-thread-3,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[11]" classname="cp2025.CorrectnessTests" time="0.004">
+    <system-out><![CDATA[[pool-13-thread-1] START deriving red(a, a)
+[pool-13-thread-1] DERIVING new statement red(a, a)
+[pool-13-thread-1] START deriving blue(a)
+[pool-13-thread-1] DERIVING new statement blue(a)
+[pool-13-thread-1] DERIVED blue(a) = true
+pool-13-thread-1 COMPLETING blue(a) = true, interrupting 1 threads: [Thread[#59,pool-13-thread-1,5,main]]
+[pool-13-thread-1] START deriving blue(a)
+[pool-13-thread-1] CACHED result for blue(a) = true
+[pool-13-thread-1] DERIVED red(a, a) = true
+pool-13-thread-1 COMPLETING red(a, a) = true, interrupting 1 threads: [Thread[#59,pool-13-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[12]" classname="cp2025.CorrectnessTests" time="0.002">
+    <system-out><![CDATA[[pool-14-thread-1] START deriving red(a, b)
+[pool-14-thread-1] DERIVING new statement red(a, b)
+[pool-14-thread-1] START deriving blue(a)
+[pool-14-thread-1] DERIVING new statement blue(a)
+[pool-14-thread-1] DERIVED blue(a) = true
+pool-14-thread-1 COMPLETING blue(a) = true, interrupting 1 threads: [Thread[#60,pool-14-thread-1,5,main]]
+[pool-14-thread-1] START deriving blue(b)
+[pool-14-thread-1] DERIVING new statement blue(b)
+[pool-14-thread-1] DERIVED blue(b) = false
+[pool-14-thread-1] DERIVED red(a, b) = false
+[pool-14-thread-1] TOP-LEVEL marking failed: [blue(b), red(a, b)]
+pool-14-thread-1 COMPLETING blue(b) = false, interrupting 0 threads: []
+pool-14-thread-1 COMPLETING red(a, b) = false, interrupting 1 threads: [Thread[#60,pool-14-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[13]" classname="cp2025.CorrectnessTests" time="0.003">
+    <system-out><![CDATA[[pool-15-thread-1] START deriving red(a, a, a)
+[pool-15-thread-1] DERIVING new statement red(a, a, a)
+[pool-15-thread-1] START deriving blue(a)
+[pool-15-thread-1] DERIVING new statement blue(a)
+[pool-15-thread-1] DERIVED blue(a) = false
+[pool-15-thread-1] DERIVED red(a, a, a) = false
+[pool-15-thread-1] TOP-LEVEL marking failed: [blue(a), red(a, a, a)]
+pool-15-thread-1 COMPLETING blue(a) = false, interrupting 0 threads: []
+pool-15-thread-1 COMPLETING red(a, a, a) = false, interrupting 1 threads: [Thread[#61,pool-15-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[14]" classname="cp2025.CorrectnessTests" time="0.003">
+    <system-out><![CDATA[[pool-16-thread-1] START deriving red(a, a, a)
+[pool-16-thread-1] DERIVING new statement red(a, a, a)
+[pool-16-thread-1] START deriving blue(a)
+[pool-16-thread-1] DERIVING new statement blue(a)
+[pool-16-thread-1] DERIVED blue(a) = false
+[pool-16-thread-1] START deriving blue(b)
+[pool-16-thread-1] DERIVING new statement blue(b)
+[pool-16-thread-1] DERIVED blue(b) = true
+pool-16-thread-1 COMPLETING blue(b) = true, interrupting 1 threads: [Thread[#62,pool-16-thread-1,5,main]]
+[pool-16-thread-1] START deriving green(a)
+[pool-16-thread-1] DERIVING new statement green(a)
+[pool-16-thread-1] DERIVED green(a) = false
+[pool-16-thread-1] START deriving blue(a)
+[pool-16-thread-1] DERIVING new statement blue(a)
+[pool-16-thread-1] DERIVED blue(a) = false
+[pool-16-thread-1] START deriving blue(b)
+[pool-16-thread-1] CACHED result for blue(b) = true
+[pool-16-thread-1] START deriving green(b)
+[pool-16-thread-1] DERIVING new statement green(b)
+[pool-16-thread-1] DERIVED green(b) = true
+pool-16-thread-1 COMPLETING green(b) = true, interrupting 1 threads: [Thread[#62,pool-16-thread-1,5,main]]
+[pool-16-thread-1] START deriving yellow(a)
+[pool-16-thread-1] DERIVING new statement yellow(a)
+[pool-16-thread-1] DERIVED yellow(a) = false
+[pool-16-thread-1] START deriving blue(a)
+[pool-16-thread-1] DERIVING new statement blue(a)
+[pool-16-thread-1] DERIVED blue(a) = false
+[pool-16-thread-1] START deriving blue(b)
+[pool-16-thread-1] CACHED result for blue(b) = true
+[pool-16-thread-1] START deriving green(a)
+[pool-16-thread-1] DERIVING new statement green(a)
+[pool-16-thread-1] DERIVED green(a) = false
+[pool-16-thread-1] START deriving blue(a)
+[pool-16-thread-1] DERIVING new statement blue(a)
+[pool-16-thread-1] DERIVED blue(a) = false
+[pool-16-thread-1] START deriving blue(b)
+[pool-16-thread-1] CACHED result for blue(b) = true
+[pool-16-thread-1] START deriving green(b)
+[pool-16-thread-1] CACHED result for green(b) = true
+[pool-16-thread-1] START deriving yellow(b)
+[pool-16-thread-1] DERIVING new statement yellow(b)
+[pool-16-thread-1] DERIVED yellow(b) = true
+pool-16-thread-1 COMPLETING yellow(b) = true, interrupting 1 threads: [Thread[#62,pool-16-thread-1,5,main]]
+[pool-16-thread-1] DERIVED red(a, a, a) = true
+pool-16-thread-1 COMPLETING red(a, a, a) = true, interrupting 1 threads: [Thread[#62,pool-16-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[15]" classname="cp2025.CorrectnessTests" time="0.002">
+    <system-out><![CDATA[[pool-17-thread-1] START deriving red(b, a, a)
+[pool-17-thread-1] DERIVING new statement red(b, a, a)
+[pool-17-thread-1] START deriving blue(a)
+[pool-17-thread-1] DERIVING new statement blue(a)
+[pool-17-thread-1] DERIVED blue(a) = false
+[pool-17-thread-1] START deriving blue(b)
+[pool-17-thread-1] DERIVING new statement blue(b)
+[pool-17-thread-1] DERIVED blue(b) = true
+pool-17-thread-1 COMPLETING blue(b) = true, interrupting 1 threads: [Thread[#63,pool-17-thread-1,5,main]]
+[pool-17-thread-1] START deriving green(a)
+[pool-17-thread-1] DERIVING new statement green(a)
+[pool-17-thread-1] DERIVED green(a) = false
+[pool-17-thread-1] START deriving blue(a)
+[pool-17-thread-1] DERIVING new statement blue(a)
+[pool-17-thread-1] DERIVED blue(a) = false
+[pool-17-thread-1] START deriving blue(b)
+[pool-17-thread-1] CACHED result for blue(b) = true
+[pool-17-thread-1] START deriving green(b)
+[pool-17-thread-1] DERIVING new statement green(b)
+[pool-17-thread-1] DERIVED green(b) = true
+pool-17-thread-1 COMPLETING green(b) = true, interrupting 1 threads: [Thread[#63,pool-17-thread-1,5,main]]
+[pool-17-thread-1] START deriving yellow(a)
+[pool-17-thread-1] DERIVING new statement yellow(a)
+[pool-17-thread-1] DERIVED yellow(a) = false
+[pool-17-thread-1] START deriving blue(a)
+[pool-17-thread-1] DERIVING new statement blue(a)
+[pool-17-thread-1] DERIVED blue(a) = false
+[pool-17-thread-1] START deriving blue(b)
+[pool-17-thread-1] CACHED result for blue(b) = true
+[pool-17-thread-1] START deriving green(a)
+[pool-17-thread-1] DERIVING new statement green(a)
+[pool-17-thread-1] DERIVED green(a) = false
+[pool-17-thread-1] START deriving blue(a)
+[pool-17-thread-1] DERIVING new statement blue(a)
+[pool-17-thread-1] DERIVED blue(a) = false
+[pool-17-thread-1] START deriving blue(b)
+[pool-17-thread-1] CACHED result for blue(b) = true
+[pool-17-thread-1] START deriving green(b)
+[pool-17-thread-1] CACHED result for green(b) = true
+[pool-17-thread-1] START deriving yellow(b)
+[pool-17-thread-1] DERIVING new statement yellow(b)
+[pool-17-thread-1] DERIVED yellow(b) = true
+pool-17-thread-1 COMPLETING yellow(b) = true, interrupting 1 threads: [Thread[#63,pool-17-thread-1,5,main]]
+[pool-17-thread-1] DERIVED red(b, a, a) = true
+pool-17-thread-1 COMPLETING red(b, a, a) = true, interrupting 1 threads: [Thread[#63,pool-17-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[16]" classname="cp2025.CorrectnessTests" time="0.006">
+    <system-out><![CDATA[[pool-18-thread-1] START deriving red(a, a, a)
+[pool-18-thread-1] DERIVING new statement red(a, a, a)
+[pool-18-thread-1] START deriving blue(a)
+[pool-18-thread-1] DERIVING new statement blue(a)
+[pool-18-thread-1] DERIVED blue(a) = true
+pool-18-thread-1 COMPLETING blue(a) = true, interrupting 1 threads: [Thread[#64,pool-18-thread-1,5,main]]
+[pool-18-thread-1] START deriving green(a, a)
+[pool-18-thread-1] DERIVING new statement green(a, a)
+[pool-18-thread-1] DERIVED green(a, a) = false
+[pool-18-thread-1] START deriving blue(b)
+[pool-18-thread-1] DERIVING new statement blue(b)
+[pool-18-thread-1] DERIVED blue(b) = true
+pool-18-thread-1 COMPLETING blue(b) = true, interrupting 1 threads: [Thread[#64,pool-18-thread-1,5,main]]
+[pool-18-thread-1] START deriving green(a, a)
+[pool-18-thread-1] DERIVING new statement green(a, a)
+[pool-18-thread-1] DERIVED green(a, a) = false
+[pool-18-thread-1] START deriving blue(a)
+[pool-18-thread-1] CACHED result for blue(a) = true
+[pool-18-thread-1] START deriving green(b, a)
+[pool-18-thread-1] DERIVING new statement green(b, a)
+[pool-18-thread-1] DERIVED green(b, a) = false
+[pool-18-thread-1] START deriving blue(b)
+[pool-18-thread-1] CACHED result for blue(b) = true
+[pool-18-thread-1] START deriving green(b, a)
+[pool-18-thread-1] DERIVING new statement green(b, a)
+[pool-18-thread-1] DERIVED green(b, a) = false
+[pool-18-thread-1] START deriving blue(a)
+[pool-18-thread-1] CACHED result for blue(a) = true
+[pool-18-thread-1] START deriving green(a, b)
+[pool-18-thread-1] DERIVING new statement green(a, b)
+[pool-18-thread-1] DERIVED green(a, b) = false
+[pool-18-thread-1] START deriving blue(b)
+[pool-18-thread-1] CACHED result for blue(b) = true
+[pool-18-thread-1] START deriving green(a, b)
+[pool-18-thread-1] DERIVING new statement green(a, b)
+[pool-18-thread-1] DERIVED green(a, b) = false
+[pool-18-thread-1] START deriving blue(a)
+[pool-18-thread-1] CACHED result for blue(a) = true
+[pool-18-thread-1] START deriving green(b, b)
+[pool-18-thread-1] DERIVING new statement green(b, b)
+[pool-18-thread-1] DERIVED green(b, b) = true
+pool-18-thread-1 COMPLETING green(b, b) = true, interrupting 1 threads: [Thread[#64,pool-18-thread-1,5,main]]
+[pool-18-thread-1] START deriving yellow(a, b, b, a)
+[pool-18-thread-1] DERIVING new statement yellow(a, b, b, a)
+[pool-18-thread-1] DERIVED yellow(a, b, b, a) = false
+[pool-18-thread-1] START deriving blue(b)
+[pool-18-thread-1] CACHED result for blue(b) = true
+[pool-18-thread-1] START deriving green(b, b)
+[pool-18-thread-1] CACHED result for green(b, b) = true
+[pool-18-thread-1] START deriving yellow(b, b, b, a)
+[pool-18-thread-1] DERIVING new statement yellow(b, b, b, a)
+[pool-18-thread-1] DERIVED yellow(b, b, b, a) = false
+[pool-18-thread-1] START deriving blue(a)
+[pool-18-thread-1] CACHED result for blue(a) = true
+[pool-18-thread-1] START deriving green(a, a)
+[pool-18-thread-1] DERIVING new statement green(a, a)
+[pool-18-thread-1] DERIVED green(a, a) = false
+[pool-18-thread-1] START deriving blue(b)
+[pool-18-thread-1] CACHED result for blue(b) = true
+[pool-18-thread-1] START deriving green(a, a)
+[pool-18-thread-1] DERIVING new statement green(a, a)
+[pool-18-thread-1] DERIVED green(a, a) = false
+[pool-18-thread-1] START deriving blue(a)
+[pool-18-thread-1] CACHED result for blue(a) = true
+[pool-18-thread-1] START deriving green(b, a)
+[pool-18-thread-1] DERIVING new statement green(b, a)
+[pool-18-thread-1] DERIVED green(b, a) = false
+[pool-18-thread-1] START deriving blue(b)
+[pool-18-thread-1] CACHED result for blue(b) = true
+[pool-18-thread-1] START deriving green(b, a)
+[pool-18-thread-1] DERIVING new statement green(b, a)
+[pool-18-thread-1] DERIVED green(b, a) = false
+[pool-18-thread-1] START deriving blue(a)
+[pool-18-thread-1] CACHED result for blue(a) = true
+[pool-18-thread-1] START deriving green(a, b)
+[pool-18-thread-1] DERIVING new statement green(a, b)
+[pool-18-thread-1] DERIVED green(a, b) = false
+[pool-18-thread-1] START deriving blue(b)
+[pool-18-thread-1] CACHED result for blue(b) = true
+[pool-18-thread-1] START deriving green(a, b)
+[pool-18-thread-1] DERIVING new statement green(a, b)
+[pool-18-thread-1] DERIVED green(a, b) = false
+[pool-18-thread-1] START deriving blue(a)
+[pool-18-thread-1] CACHED result for blue(a) = true
+[pool-18-thread-1] START deriving green(b, b)
+[pool-18-thread-1] CACHED result for green(b, b) = true
+[pool-18-thread-1] START deriving yellow(a, b, b, b)
+[pool-18-thread-1] DERIVING new statement yellow(a, b, b, b)
+[pool-18-thread-1] DERIVED yellow(a, b, b, b) = false
+[pool-18-thread-1] START deriving blue(b)
+[pool-18-thread-1] CACHED result for blue(b) = true
+[pool-18-thread-1] START deriving green(b, b)
+[pool-18-thread-1] CACHED result for green(b, b) = true
+[pool-18-thread-1] START deriving yellow(b, b, b, b)
+[pool-18-thread-1] DERIVING new statement yellow(b, b, b, b)
+[pool-18-thread-1] DERIVED yellow(b, b, b, b) = true
+pool-18-thread-1 COMPLETING yellow(b, b, b, b) = true, interrupting 1 threads: [Thread[#64,pool-18-thread-1,5,main]]
+[pool-18-thread-1] DERIVED red(a, a, a) = true
+pool-18-thread-1 COMPLETING red(a, a, a) = true, interrupting 1 threads: [Thread[#64,pool-18-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[17]" classname="cp2025.CorrectnessTests" time="0.006">
+    <system-out><![CDATA[[pool-19-thread-1] START deriving red(a)
+[pool-19-thread-1] DERIVING new statement red(a)
+[pool-19-thread-2] START deriving red(b)
+[pool-19-thread-2] DERIVING new statement red(b)
+[pool-19-thread-2] START deriving blue(b, a)
+[pool-19-thread-1] START deriving blue(a, a)
+[pool-19-thread-2] DERIVING new statement blue(b, a)
+[pool-19-thread-1] DERIVING new statement blue(a, a)
+[pool-19-thread-1] START deriving green(a, a, a)
+[pool-19-thread-1] DERIVING new statement green(a, a, a)
+[pool-19-thread-2] START deriving green(b, a, a)
+[pool-19-thread-1] START deriving yellow(a, a, a, a)
+[pool-19-thread-1] DERIVING new statement yellow(a, a, a, a)
+[pool-19-thread-2] DERIVING new statement green(b, a, a)
+[pool-19-thread-1] DERIVED yellow(a, a, a, a) = true
+pool-19-thread-1 COMPLETING yellow(a, a, a, a) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+[pool-19-thread-1] START deriving yellow(a, a, a, b)
+[pool-19-thread-1] DERIVING new statement yellow(a, a, a, b)
+[pool-19-thread-1] DERIVED yellow(a, a, a, b) = true
+[pool-19-thread-2] START deriving yellow(b, a, a, a)
+pool-19-thread-1 COMPLETING yellow(a, a, a, b) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+[pool-19-thread-1] DERIVED green(a, a, a) = true
+[pool-19-thread-2] DERIVING new statement yellow(b, a, a, a)
+pool-19-thread-1 COMPLETING green(a, a, a) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+[pool-19-thread-1] START deriving green(a, a, b)
+[pool-19-thread-1] DERIVING new statement green(a, a, b)
+[pool-19-thread-1] START deriving yellow(a, a, b, a)
+[pool-19-thread-1] DERIVING new statement yellow(a, a, b, a)
+[pool-19-thread-2] DERIVED yellow(b, a, a, a) = true
+[pool-19-thread-1] DERIVED yellow(a, a, b, a) = true
+pool-19-thread-1 COMPLETING yellow(a, a, b, a) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+pool-19-thread-2 COMPLETING yellow(b, a, a, a) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-1] START deriving yellow(a, a, b, b)
+[pool-19-thread-1] DERIVING new statement yellow(a, a, b, b)
+[pool-19-thread-1] DERIVED yellow(a, a, b, b) = true
+[pool-19-thread-2] START deriving yellow(b, a, a, b)
+pool-19-thread-1 COMPLETING yellow(a, a, b, b) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+[pool-19-thread-1] DERIVED green(a, a, b) = true
+[pool-19-thread-2] DERIVING new statement yellow(b, a, a, b)
+pool-19-thread-1 COMPLETING green(a, a, b) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+[pool-19-thread-1] DERIVED blue(a, a) = true
+pool-19-thread-1 COMPLETING blue(a, a) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+[pool-19-thread-1] START deriving blue(a, b)
+[pool-19-thread-1] DERIVING new statement blue(a, b)
+[pool-19-thread-1] START deriving green(a, b, a)
+[pool-19-thread-2] DERIVED yellow(b, a, a, b) = true
+[pool-19-thread-1] DERIVING new statement green(a, b, a)
+[pool-19-thread-1] START deriving yellow(a, b, a, a)
+[pool-19-thread-1] DERIVING new statement yellow(a, b, a, a)
+pool-19-thread-2 COMPLETING yellow(b, a, a, b) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-1] DERIVED yellow(a, b, a, a) = true
+[pool-19-thread-2] DERIVED green(b, a, a) = true
+pool-19-thread-1 COMPLETING yellow(a, b, a, a) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+pool-19-thread-2 COMPLETING green(b, a, a) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-2] START deriving green(b, a, b)
+[pool-19-thread-1] START deriving yellow(a, b, a, b)
+[pool-19-thread-2] DERIVING new statement green(b, a, b)
+[pool-19-thread-1] DERIVING new statement yellow(a, b, a, b)
+[pool-19-thread-2] START deriving yellow(b, a, b, a)
+[pool-19-thread-1] DERIVED yellow(a, b, a, b) = true
+[pool-19-thread-2] DERIVING new statement yellow(b, a, b, a)
+pool-19-thread-1 COMPLETING yellow(a, b, a, b) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+[pool-19-thread-1] DERIVED green(a, b, a) = true
+[pool-19-thread-2] DERIVED yellow(b, a, b, a) = true
+pool-19-thread-1 COMPLETING green(a, b, a) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+pool-19-thread-2 COMPLETING yellow(b, a, b, a) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-1] START deriving green(a, b, b)
+[pool-19-thread-1] DERIVING new statement green(a, b, b)
+[pool-19-thread-2] START deriving yellow(b, a, b, b)
+[pool-19-thread-2] DERIVING new statement yellow(b, a, b, b)
+[pool-19-thread-2] DERIVED yellow(b, a, b, b) = true
+pool-19-thread-2 COMPLETING yellow(b, a, b, b) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-2] DERIVED green(b, a, b) = true
+pool-19-thread-2 COMPLETING green(b, a, b) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-2] DERIVED blue(b, a) = true
+pool-19-thread-2 COMPLETING blue(b, a) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-2] START deriving blue(b, b)
+[pool-19-thread-2] DERIVING new statement blue(b, b)
+[pool-19-thread-1] START deriving yellow(a, b, b, a)
+[pool-19-thread-2] START deriving green(b, b, a)
+[pool-19-thread-2] DERIVING new statement green(b, b, a)
+[pool-19-thread-1] DERIVING new statement yellow(a, b, b, a)
+[pool-19-thread-2] START deriving yellow(b, b, a, a)
+[pool-19-thread-2] DERIVING new statement yellow(b, b, a, a)
+[pool-19-thread-2] DERIVED yellow(b, b, a, a) = true
+pool-19-thread-2 COMPLETING yellow(b, b, a, a) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-1] DERIVED yellow(a, b, b, a) = true
+[pool-19-thread-2] START deriving yellow(b, b, a, b)
+[pool-19-thread-2] DERIVING new statement yellow(b, b, a, b)
+[pool-19-thread-2] DERIVED yellow(b, b, a, b) = true
+pool-19-thread-1 COMPLETING yellow(a, b, b, a) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+pool-19-thread-2 COMPLETING yellow(b, b, a, b) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-2] DERIVED green(b, b, a) = true
+pool-19-thread-2 COMPLETING green(b, b, a) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-2] START deriving green(b, b, b)
+[pool-19-thread-2] DERIVING new statement green(b, b, b)
+[pool-19-thread-1] START deriving yellow(a, b, b, b)
+[pool-19-thread-1] DERIVING new statement yellow(a, b, b, b)
+[pool-19-thread-2] START deriving yellow(b, b, b, a)
+[pool-19-thread-2] DERIVING new statement yellow(b, b, b, a)
+[pool-19-thread-2] DERIVED yellow(b, b, b, a) = true
+pool-19-thread-2 COMPLETING yellow(b, b, b, a) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-2] START deriving yellow(b, b, b, b)
+[pool-19-thread-2] DERIVING new statement yellow(b, b, b, b)
+[pool-19-thread-1] DERIVED yellow(a, b, b, b) = true
+[pool-19-thread-2] DERIVED yellow(b, b, b, b) = true
+pool-19-thread-2 COMPLETING yellow(b, b, b, b) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-2] DERIVED green(b, b, b) = true
+pool-19-thread-1 COMPLETING yellow(a, b, b, b) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+pool-19-thread-2 COMPLETING green(b, b, b) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-2] DERIVED blue(b, b) = true
+pool-19-thread-2 COMPLETING blue(b, b) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+[pool-19-thread-1] DERIVED green(a, b, b) = true
+[pool-19-thread-2] DERIVED red(b) = true
+pool-19-thread-2 COMPLETING red(b) = true, interrupting 1 threads: [Thread[#66,pool-19-thread-2,5,main]]
+pool-19-thread-1 COMPLETING green(a, b, b) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+[pool-19-thread-1] DERIVED blue(a, b) = true
+pool-19-thread-1 COMPLETING blue(a, b) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+[pool-19-thread-1] DERIVED red(a) = true
+pool-19-thread-1 COMPLETING red(a) = true, interrupting 1 threads: [Thread[#65,pool-19-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[18]" classname="cp2025.CorrectnessTests" time="0.003">
+    <system-out><![CDATA[[pool-20-thread-1] START deriving reach(d)
+[pool-20-thread-1] DERIVING new statement reach(d)
+[pool-20-thread-1] START deriving reach(e)
+[pool-20-thread-1] DERIVING new statement reach(e)
+[pool-20-thread-1] CYCLE detected for reach(d)
+[pool-20-thread-1] DERIVED reach(e) = false
+[pool-20-thread-1] DERIVED reach(d) = false
+[pool-20-thread-1] TOP-LEVEL marking failed: [reach(e), reach(d)]
+pool-20-thread-1 COMPLETING reach(e) = false, interrupting 0 threads: []
+pool-20-thread-1 COMPLETING reach(d) = false, interrupting 1 threads: [Thread[#67,pool-20-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[19]" classname="cp2025.CorrectnessTests" time="0.002">
+    <system-out><![CDATA[[pool-21-thread-1] START deriving red(b)
+[pool-21-thread-1] DERIVING new statement red(b)
+[pool-21-thread-1] START deriving blue(b)
+[pool-21-thread-1] DERIVING new statement blue(b)
+[pool-21-thread-1] DERIVED blue(b) = true
+pool-21-thread-1 COMPLETING blue(b) = true, interrupting 1 threads: [Thread[#68,pool-21-thread-1,5,main]]
+[pool-21-thread-1] START deriving blue(b)
+[pool-21-thread-1] CACHED result for blue(b) = true
+[pool-21-thread-1] DERIVED red(b) = true
+[pool-21-thread-2] START deriving blue(b)
+pool-21-thread-1 COMPLETING red(b) = true, interrupting 1 threads: [Thread[#68,pool-21-thread-1,5,main]]
+[pool-21-thread-2] CACHED result for blue(b) = true
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[20]" classname="cp2025.CorrectnessTests" time="0.002">
+    <system-out><![CDATA[[pool-22-thread-2] START deriving p(a)
+[pool-22-thread-2] DERIVING new statement p(a)
+[pool-22-thread-1] START deriving q(a)
+[pool-22-thread-1] DERIVING new statement q(a)
+[pool-22-thread-1] DERIVED q(a) = false
+[pool-22-thread-1] TOP-LEVEL marking failed: [q(a)]
+pool-22-thread-1 COMPLETING q(a) = false, interrupting 1 threads: [Thread[#70,pool-22-thread-1,5,main]]
+[pool-22-thread-2] START deriving q(a)
+[pool-22-thread-2] CACHED result for q(a) = false
+[pool-22-thread-2] START deriving q(b)
+[pool-22-thread-2] DERIVING new statement q(b)
+[pool-22-thread-2] DERIVED q(b) = true
+pool-22-thread-2 COMPLETING q(b) = true, interrupting 1 threads: [Thread[#71,pool-22-thread-2,5,main]]
+[pool-22-thread-2] DERIVED p(a) = true
+pool-22-thread-2 COMPLETING p(a) = true, interrupting 1 threads: [Thread[#71,pool-22-thread-2,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[21]" classname="cp2025.CorrectnessTests" time="0.003">
+    <system-out><![CDATA[[pool-23-thread-1] START deriving p(a)
+[pool-23-thread-1] DERIVING new statement p(a)
+[pool-23-thread-1] START deriving q(a)
+[pool-23-thread-1] DERIVING new statement q(a)
+[pool-23-thread-1] CYCLE detected for p(a)
+[pool-23-thread-1] START deriving p(b)
+[pool-23-thread-1] DERIVING new statement p(b)
+[pool-23-thread-1] DERIVED p(b) = true
+pool-23-thread-1 COMPLETING p(b) = true, interrupting 1 threads: [Thread[#72,pool-23-thread-1,5,main]]
+[pool-23-thread-1] DERIVED q(a) = true
+pool-23-thread-1 COMPLETING q(a) = true, interrupting 1 threads: [Thread[#72,pool-23-thread-1,5,main]]
+[pool-23-thread-1] DERIVED p(a) = true
+pool-23-thread-1 COMPLETING p(a) = true, interrupting 1 threads: [Thread[#72,pool-23-thread-1,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[22]" classname="cp2025.CorrectnessTests" time="0.003">
+    <system-out><![CDATA[[pool-24-thread-1] START deriving p(a)
+[pool-24-thread-1] DERIVING new statement p(a)
+[pool-24-thread-1] START deriving p(b)
+[pool-24-thread-1] DERIVING new statement p(b)
+[pool-24-thread-1] CYCLE detected for p(a)
+[pool-24-thread-1] DERIVED p(b) = false
+[pool-24-thread-2] START deriving p(b)
+[pool-24-thread-2] DERIVING new statement p(b)
+[pool-24-thread-2] START deriving p(a)
+[pool-24-thread-2] DERIVING new statement p(a)
+[pool-24-thread-2] CYCLE detected for p(b)
+[pool-24-thread-2] START deriving p(c)
+[pool-24-thread-2] DERIVING new statement p(c)
+[pool-24-thread-1] START deriving p(c)
+[pool-24-thread-2] DERIVED p(c) = true
+[pool-24-thread-1] DERIVING new statement p(c)
+[pool-24-thread-1] DERIVED p(c) = true
+pool-24-thread-2 COMPLETING p(c) = true, interrupting 2 threads: [Thread[#73,pool-24-thread-1,5,main], Thread[#74,pool-24-thread-2,5,main]]
+  -> interrupting pool-24-thread-1
+pool-24-thread-1 SKIPPING complete for p(c) (already set to true)
+[pool-24-thread-2] DERIVED p(a) = true
+[pool-24-thread-1] DERIVED p(a) = true
+pool-24-thread-2 COMPLETING p(a) = true, interrupting 2 threads: [Thread[#73,pool-24-thread-1,5,main], Thread[#74,pool-24-thread-2,5,main]]
+  -> interrupting pool-24-thread-1
+pool-24-thread-1 SKIPPING complete for p(a) (already set to true)
+[pool-24-thread-2] DERIVED p(b) = true
+pool-24-thread-2 COMPLETING p(b) = true, interrupting 1 threads: [Thread[#74,pool-24-thread-2,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[23]" classname="cp2025.CorrectnessTests" time="0.002">
+    <system-out><![CDATA[[pool-25-thread-1] START deriving p(a)
+[pool-25-thread-1] DERIVING new statement p(a)
+[pool-25-thread-3] START deriving p(c)
+[pool-25-thread-3] DERIVING new statement p(c)
+[pool-25-thread-1] START deriving p(b)
+[pool-25-thread-1] DERIVING new statement p(b)
+[pool-25-thread-1] START deriving p(c)
+[pool-25-thread-3] START deriving p(a)
+[pool-25-thread-3] DERIVING new statement p(a)
+[pool-25-thread-1] DERIVING new statement p(c)
+[pool-25-thread-2] START deriving p(b)
+[pool-25-thread-2] DERIVING new statement p(b)
+[pool-25-thread-3] START deriving p(b)
+[pool-25-thread-1] CYCLE detected for p(a)
+[pool-25-thread-3] DERIVING new statement p(b)
+[pool-25-thread-3] CYCLE detected for p(c)
+[pool-25-thread-3] DERIVED p(b) = false
+[pool-25-thread-3] START deriving p(d)
+[pool-25-thread-3] DERIVING new statement p(d)
+[pool-25-thread-2] START deriving p(c)
+[pool-25-thread-2] DERIVING new statement p(c)
+[pool-25-thread-3] DERIVED p(d) = true
+[pool-25-thread-2] START deriving p(a)
+[pool-25-thread-2] DERIVING new statement p(a)
+pool-25-thread-3 COMPLETING p(d) = true, interrupting 1 threads: [Thread[#77,pool-25-thread-3,5,main]]
+[pool-25-thread-3] DERIVED p(a) = true
+pool-25-thread-3 COMPLETING p(a) = true, interrupting 3 threads: [Thread[#75,pool-25-thread-1,5,main], Thread[#77,pool-25-thread-3,5,main], Thread[#76,pool-25-thread-2,5,main]]
+[pool-25-thread-2] CYCLE detected for p(b)
+  -> interrupting pool-25-thread-1
+  -> interrupting pool-25-thread-2
+[pool-25-thread-3] DERIVED p(c) = true
+pool-25-thread-3 COMPLETING p(c) = true, interrupting 3 threads: [Thread[#77,pool-25-thread-3,5,main], Thread[#75,pool-25-thread-1,5,main], Thread[#76,pool-25-thread-2,5,main]]
+  -> interrupting pool-25-thread-1
+  -> interrupting pool-25-thread-2
+[pool-25-thread-1] DERIVED p(c) = false
+[pool-25-thread-1] DERIVED p(b) = false
+[pool-25-thread-1] START deriving p(d)
+[pool-25-thread-1] CACHED result for p(d) = true
+[pool-25-thread-1] DERIVED p(a) = true
+pool-25-thread-1 SKIPPING complete for p(a) (already set to true)
+[pool-25-thread-2] INTERRUPTED while deriving p(a)
+[pool-25-thread-2] Result available after interrupt: true
+[pool-25-thread-2] USING available result for p(a) = true
+[pool-25-thread-2] DERIVED p(c) = true
+pool-25-thread-2 SKIPPING complete for p(c) (already set to true)
+[pool-25-thread-2] DERIVED p(b) = true
+pool-25-thread-2 COMPLETING p(b) = true, interrupting 1 threads: [Thread[#76,pool-25-thread-2,5,main]]
+]]></system-out>
+  </testcase>
+  <testcase name="testFiles(String, String)[24]" classname="cp2025.CorrectnessTests" time="0.004">
+    <system-out><![CDATA[[pool-26-thread-1] START deriving reach(a, c)
+[pool-26-thread-2] START deriving reach(c, a)
+[pool-26-thread-1] DERIVING new statement reach(a, c)
+[pool-26-thread-2] DERIVING new statement reach(c, a)
+[pool-26-thread-1] START deriving arc(a, c)
+[pool-26-thread-1] DERIVING new statement arc(a, c)
+[pool-26-thread-2] START deriving arc(c, a)
+[pool-26-thread-2] DERIVING new statement arc(c, a)
+[pool-26-thread-1] DERIVED arc(a, c) = false
+[pool-26-thread-2] DERIVED arc(c, a) = false
+[pool-26-thread-3] START deriving reach(a, d)
+[pool-26-thread-3] DERIVING new statement reach(a, d)
+[pool-26-thread-3] START deriving arc(a, d)
+[pool-26-thread-1] START deriving arc(a, a)
+[pool-26-thread-2] START deriving arc(c, a)
+[pool-26-thread-4] START deriving reach(e, b)
+[pool-26-thread-4] DERIVING new statement reach(e, b)
+[pool-26-thread-1] DERIVING new statement arc(a, a)
+[pool-26-thread-3] DERIVING new statement arc(a, d)
+[pool-26-thread-2] DERIVING new statement arc(c, a)
+[pool-26-thread-1] DERIVED arc(a, a) = false
+[pool-26-thread-4] START deriving arc(e, b)
+[pool-26-thread-4] DERIVING new statement arc(e, b)
+[pool-26-thread-4] DERIVED arc(e, b) = false
+[pool-26-thread-3] DERIVED arc(a, d) = false
+[pool-26-thread-5] START deriving reach(d, e)
+[pool-26-thread-1] START deriving arc(a, b)
+[pool-26-thread-2] DERIVED arc(c, a) = false
+[pool-26-thread-5] DERIVING new statement reach(d, e)
+[pool-26-thread-1] DERIVING new statement arc(a, b)
+[pool-26-thread-4] START deriving arc(e, a)
+[pool-26-thread-4] DERIVING new statement arc(e, a)
+[pool-26-thread-4] DERIVED arc(e, a) = false
+[pool-26-thread-4] START deriving arc(e, b)
+[pool-26-thread-4] DERIVING new statement arc(e, b)
+[pool-26-thread-4] DERIVED arc(e, b) = false
+[pool-26-thread-1] DERIVED arc(a, b) = true
+[pool-26-thread-2] START deriving arc(c, b)
+[pool-26-thread-5] START deriving arc(d, e)
+[pool-26-thread-3] START deriving arc(a, a)
+[pool-26-thread-4] START deriving arc(e, c)
+[pool-26-thread-4] DERIVING new statement arc(e, c)
+[pool-26-thread-2] DERIVING new statement arc(c, b)
+[pool-26-thread-4] DERIVED arc(e, c) = false
+[pool-26-thread-3] DERIVING new statement arc(a, a)
+[pool-26-thread-5] DERIVING new statement arc(d, e)
+[pool-26-thread-4] START deriving arc(e, d)
+[pool-26-thread-2] DERIVED arc(c, b) = false
+pool-26-thread-1 COMPLETING arc(a, b) = true, interrupting 1 threads: [Thread[#78,pool-26-thread-1,5,main]]
+[pool-26-thread-4] DERIVING new statement arc(e, d)
+[pool-26-thread-6] START deriving reach(e, d)
+[pool-26-thread-3] DERIVED arc(a, a) = false
+[pool-26-thread-6] DERIVING new statement reach(e, d)
+[pool-26-thread-1] START deriving reach(b, c)
+[pool-26-thread-4] DERIVED arc(e, d) = true
+[pool-26-thread-5] DERIVED arc(d, e) = true
+[pool-26-thread-1] DERIVING new statement reach(b, c)
+pool-26-thread-4 COMPLETING arc(e, d) = true, interrupting 1 threads: [Thread[#81,pool-26-thread-4,5,main]]
+[pool-26-thread-4] START deriving reach(d, b)
+[pool-26-thread-2] START deriving arc(c, c)
+[pool-26-thread-6] START deriving arc(e, d)
+[pool-26-thread-4] DERIVING new statement reach(d, b)
+[pool-26-thread-6] CACHED result for arc(e, d) = true
+[pool-26-thread-6] DERIVED reach(e, d) = true
+[pool-26-thread-4] START deriving arc(d, b)
+[pool-26-thread-3] START deriving arc(a, b)
+[pool-26-thread-4] DERIVING new statement arc(d, b)
+pool-26-thread-6 COMPLETING reach(e, d) = true, interrupting 1 threads: [Thread[#83,pool-26-thread-6,5,main]]
+[pool-26-thread-4] DERIVED arc(d, b) = false
+pool-26-thread-5 COMPLETING arc(d, e) = true, interrupting 1 threads: [Thread[#82,pool-26-thread-5,5,main]]
+[pool-26-thread-1] START deriving arc(b, c)
+[pool-26-thread-2] DERIVING new statement arc(c, c)
+[pool-26-thread-3] CACHED result for arc(a, b) = true
+[pool-26-thread-4] START deriving arc(d, a)
+[pool-26-thread-4] DERIVING new statement arc(d, a)
+[pool-26-thread-4] DERIVED arc(d, a) = false
+[pool-26-thread-3] START deriving reach(b, d)
+[pool-26-thread-3] DERIVING new statement reach(b, d)
+[pool-26-thread-4] START deriving arc(d, b)
+[pool-26-thread-4] DERIVING new statement arc(d, b)
+[pool-26-thread-4] DERIVED arc(d, b) = false
+[pool-26-thread-3] START deriving arc(b, d)
+[pool-26-thread-3] DERIVING new statement arc(b, d)
+[pool-26-thread-4] START deriving arc(d, c)
+[pool-26-thread-4] DERIVING new statement arc(d, c)
+[pool-26-thread-3] DERIVED arc(b, d) = false
+[pool-26-thread-4] DERIVED arc(d, c) = false
+[pool-26-thread-1] DERIVING new statement arc(b, c)
+[pool-26-thread-4] START deriving arc(d, d)
+[pool-26-thread-2] DERIVED arc(c, c) = false
+[pool-26-thread-4] DERIVING new statement arc(d, d)
+[pool-26-thread-3] START deriving arc(b, a)
+[pool-26-thread-3] DERIVING new statement arc(b, a)
+[pool-26-thread-4] DERIVED arc(d, d) = false
+[pool-26-thread-3] DERIVED arc(b, a) = false
+[pool-26-thread-4] START deriving arc(d, e)
+[pool-26-thread-4] CACHED result for arc(d, e) = true
+[pool-26-thread-3] START deriving arc(b, b)
+[pool-26-thread-3] DERIVING new statement arc(b, b)
+[pool-26-thread-4] CYCLE detected for reach(e, b)
+[pool-26-thread-4] DERIVED reach(d, b) = false
+[pool-26-thread-3] DERIVED arc(b, b) = false
+[pool-26-thread-1] DERIVED arc(b, c) = true
+[pool-26-thread-2] START deriving arc(c, d)
+[pool-26-thread-5] DERIVED reach(d, e) = true
+[pool-26-thread-3] START deriving arc(b, c)
+[pool-26-thread-4] START deriving arc(e, e)
+[pool-26-thread-4] DERIVING new statement arc(e, e)
+pool-26-thread-5 COMPLETING reach(d, e) = true, interrupting 1 threads: [Thread[#82,pool-26-thread-5,5,main]]
+[pool-26-thread-4] DERIVED arc(e, e) = false
+pool-26-thread-1 COMPLETING arc(b, c) = true, interrupting 1 threads: [Thread[#78,pool-26-thread-1,5,main]]
+[pool-26-thread-4] DERIVED reach(e, b) = false
+[pool-26-thread-2] DERIVING new statement arc(c, d)
+[pool-26-thread-1] DERIVED reach(b, c) = true
+[pool-26-thread-2] DERIVED arc(c, d) = false
+[pool-26-thread-4] TOP-LEVEL marking failed: [arc(e, c), arc(d, b), arc(e, b), arc(d, a), arc(d, d), arc(e, e), arc(d, c), arc(e, a), reach(d, b), reach(e, b)]
+pool-26-thread-1 COMPLETING reach(b, c) = true, interrupting 1 threads: [Thread[#78,pool-26-thread-1,5,main]]
+pool-26-thread-4 COMPLETING arc(e, c) = false, interrupting 0 threads: []
+[pool-26-thread-3] CACHED result for arc(b, c) = true
+[pool-26-thread-1] DERIVED reach(a, c) = true
+pool-26-thread-4 COMPLETING arc(d, b) = false, interrupting 0 threads: []
+[pool-26-thread-2] START deriving arc(c, e)
+pool-26-thread-4 COMPLETING arc(e, b) = false, interrupting 0 threads: []
+pool-26-thread-1 COMPLETING reach(a, c) = true, interrupting 1 threads: [Thread[#78,pool-26-thread-1,5,main]]
+[pool-26-thread-2] DERIVING new statement arc(c, e)
+pool-26-thread-4 COMPLETING arc(d, a) = false, interrupting 0 threads: []
+[pool-26-thread-2] DERIVED arc(c, e) = false
+pool-26-thread-4 COMPLETING arc(d, d) = false, interrupting 0 threads: []
+pool-26-thread-4 COMPLETING arc(e, e) = false, interrupting 0 threads: []
+[pool-26-thread-2] DERIVED reach(c, a) = false
+pool-26-thread-4 COMPLETING arc(d, c) = false, interrupting 0 threads: []
+[pool-26-thread-3] START deriving reach(c, d)
+[pool-26-thread-2] TOP-LEVEL marking failed: [arc(c, a), arc(c, c), arc(c, b), reach(c, a), arc(c, e), arc(c, d)]
+pool-26-thread-4 COMPLETING arc(e, a) = false, interrupting 0 threads: []
+[pool-26-thread-3] DERIVING new statement reach(c, d)
+pool-26-thread-2 COMPLETING arc(c, a) = false, interrupting 0 threads: []
+pool-26-thread-4 COMPLETING reach(d, b) = false, interrupting 0 threads: []
+pool-26-thread-2 COMPLETING arc(c, c) = false, interrupting 0 threads: []
+pool-26-thread-4 COMPLETING reach(e, b) = false, interrupting 1 threads: [Thread[#81,pool-26-thread-4,5,main]]
+pool-26-thread-2 COMPLETING arc(c, b) = false, interrupting 0 threads: []
+[pool-26-thread-3] START deriving arc(c, d)
+[pool-26-thread-3] DERIVING new statement arc(c, d)
+pool-26-thread-2 COMPLETING reach(c, a) = false, interrupting 1 threads: [Thread[#79,pool-26-thread-2,5,main]]
+[pool-26-thread-3] DERIVED arc(c, d) = false
+pool-26-thread-2 COMPLETING arc(c, e) = false, interrupting 0 threads: []
+pool-26-thread-2 COMPLETING arc(c, d) = false, interrupting 0 threads: []
+[pool-26-thread-3] START deriving arc(c, a)
+[pool-26-thread-3] CACHED result for arc(c, a) = false
+[pool-26-thread-3] START deriving arc(c, b)
+[pool-26-thread-3] CACHED result for arc(c, b) = false
+[pool-26-thread-3] START deriving arc(c, c)
+[pool-26-thread-3] CACHED result for arc(c, c) = false
+[pool-26-thread-3] START deriving arc(c, d)
+[pool-26-thread-3] CACHED result for arc(c, d) = false
+[pool-26-thread-3] START deriving arc(c, e)
+[pool-26-thread-3] CACHED result for arc(c, e) = false
+[pool-26-thread-3] DERIVED reach(c, d) = false
+[pool-26-thread-3] START deriving arc(b, d)
+[pool-26-thread-3] DERIVING new statement arc(b, d)
+[pool-26-thread-3] DERIVED arc(b, d) = false
+[pool-26-thread-3] START deriving arc(b, e)
+[pool-26-thread-3] DERIVING new statement arc(b, e)
+[pool-26-thread-3] DERIVED arc(b, e) = false
+[pool-26-thread-3] DERIVED reach(b, d) = false
+[pool-26-thread-3] START deriving arc(a, c)
+[pool-26-thread-3] DERIVING new statement arc(a, c)
+[pool-26-thread-3] DERIVED arc(a, c) = false
+[pool-26-thread-3] START deriving arc(a, d)
+[pool-26-thread-3] DERIVING new statement arc(a, d)
+[pool-26-thread-3] DERIVED arc(a, d) = false
+[pool-26-thread-3] START deriving arc(a, e)
+[pool-26-thread-3] DERIVING new statement arc(a, e)
+[pool-26-thread-3] DERIVED arc(a, e) = false
+[pool-26-thread-3] DERIVED reach(a, d) = false
+[pool-26-thread-3] TOP-LEVEL marking failed: [arc(a, a), arc(b, b), arc(b, a), reach(a, d), reach(b, d), reach(c, d), arc(b, d), arc(a, c), arc(c, d), arc(a, e), arc(a, d), arc(b, e)]
+pool-26-thread-3 COMPLETING arc(a, a) = false, interrupting 0 threads: []
+pool-26-thread-3 COMPLETING arc(b, b) = false, interrupting 0 threads: []
+pool-26-thread-3 COMPLETING arc(b, a) = false, interrupting 0 threads: []
+pool-26-thread-3 COMPLETING reach(a, d) = false, interrupting 1 threads: [Thread[#80,pool-26-thread-3,5,main]]
+pool-26-thread-3 COMPLETING reach(b, d) = false, interrupting 0 threads: []
+pool-26-thread-3 COMPLETING reach(c, d) = false, interrupting 0 threads: []
+pool-26-thread-3 COMPLETING arc(b, d) = false, interrupting 0 threads: []
+pool-26-thread-3 COMPLETING arc(a, c) = false, interrupting 0 threads: []
+pool-26-thread-3 SKIPPING complete for arc(c, d) (already set to false)
+pool-26-thread-3 COMPLETING arc(a, e) = false, interrupting 0 threads: []
+pool-26-thread-3 COMPLETING arc(a, d) = false, interrupting 0 threads: []
+pool-26-thread-3 COMPLETING arc(b, e) = false, interrupting 0 threads: []
+]]></system-out>
+  </testcase>
+  <testcase name="testBasicReachability" classname="cp2025.CorrectnessTests" time="0.008">
+    <system-out><![CDATA[[pool-27-thread-3] START deriving reach(c)
+[pool-27-thread-4] START deriving reach(d)
+[pool-27-thread-1] START deriving reach(a)
+[pool-27-thread-4] DERIVING new statement reach(d)
+[pool-27-thread-1] DERIVING new statement reach(a)
+[pool-27-thread-3] DERIVING new statement reach(c)
+[pool-27-thread-1] DERIVED reach(a) = true
+[pool-27-thread-4] START deriving reach(e)
+[pool-27-thread-3] START deriving reach(b)
+[pool-27-thread-4] DERIVING new statement reach(e)
+[pool-27-thread-3] DERIVING new statement reach(b)
+pool-27-thread-1 COMPLETING reach(a) = true, interrupting 1 threads: [Thread[#84,pool-27-thread-1,5,main]]
+[pool-27-thread-4] CYCLE detected for reach(d)
+[pool-27-thread-3] START deriving reach(a)
+[pool-27-thread-2] START deriving reach(b)
+[pool-27-thread-4] DERIVED reach(e) = false
+[pool-27-thread-3] CACHED result for reach(a) = true
+[pool-27-thread-2] DERIVING new statement reach(b)
+[pool-27-thread-5] START deriving reach(e)
+[pool-27-thread-3] DERIVED reach(b) = true
+[pool-27-thread-5] DERIVING new statement reach(e)
+[pool-27-thread-4] DERIVED reach(d) = false
+[pool-27-thread-4] TOP-LEVEL marking failed: [reach(e), reach(d)]
+pool-27-thread-3 COMPLETING reach(b) = true, interrupting 2 threads: [Thread[#86,pool-27-thread-3,5,main], Thread[#85,pool-27-thread-2,5,main]]
+[pool-27-thread-2] START deriving reach(a)
+[pool-27-thread-5] START deriving reach(d)
+  -> interrupting pool-27-thread-2
+[pool-27-thread-2] CACHED result for reach(a) = true
+[pool-27-thread-5] DERIVING new statement reach(d)
+[pool-27-thread-3] DERIVED reach(c) = true
+[pool-27-thread-2] DERIVED reach(b) = true
+pool-27-thread-4 COMPLETING reach(e) = false, interrupting 1 threads: [Thread[#88,pool-27-thread-5,5,main]]
+  -> interrupting pool-27-thread-5
+pool-27-thread-2 SKIPPING complete for reach(b) (already set to true)
+pool-27-thread-3 COMPLETING reach(c) = true, interrupting 1 threads: [Thread[#86,pool-27-thread-3,5,main]]
+pool-27-thread-4 COMPLETING reach(d) = false, interrupting 2 threads: [Thread[#87,pool-27-thread-4,5,main], Thread[#88,pool-27-thread-5,5,main]]
+  -> interrupting pool-27-thread-5
+[pool-27-thread-5] INTERRUPTED at entry for reach(e)
+[pool-27-thread-5] INTERRUPTED while deriving reach(d)
+[pool-27-thread-5] Result available after interrupt: false
+[pool-27-thread-5] USING available result for reach(d) = false
+[pool-27-thread-5] DERIVED reach(e) = false
+[pool-27-thread-5] TOP-LEVEL marking failed: [reach(e)]
+pool-27-thread-5 SKIPPING complete for reach(e) (already set to false)
+]]></system-out>
+  </testcase>
+  <testcase name="testBasicTransitivity" classname="cp2025.CorrectnessTests" time="0.004">
+    <system-out><![CDATA[[pool-28-thread-1] START deriving reach(a, c)
+[pool-28-thread-2] START deriving reach(c, a)
+[pool-28-thread-2] DERIVING new statement reach(c, a)
+[pool-28-thread-1] DERIVING new statement reach(a, c)
+[pool-28-thread-3] START deriving reach(a, d)
+[pool-28-thread-3] DERIVING new statement reach(a, d)
+[pool-28-thread-2] START deriving arc(c, a)
+[pool-28-thread-1] START deriving arc(a, c)
+[pool-28-thread-2] DERIVING new statement arc(c, a)
+[pool-28-thread-1] DERIVING new statement arc(a, c)
+[pool-28-thread-3] START deriving arc(a, d)
+[pool-28-thread-3] DERIVING new statement arc(a, d)
+[pool-28-thread-3] DERIVED arc(a, d) = false
+[pool-28-thread-2] DERIVED arc(c, a) = false
+[pool-28-thread-1] DERIVED arc(a, c) = false
+[pool-28-thread-3] START deriving arc(a, a)
+[pool-28-thread-3] DERIVING new statement arc(a, a)
+[pool-28-thread-2] START deriving arc(c, a)
+[pool-28-thread-3] DERIVED arc(a, a) = false
+[pool-28-thread-1] START deriving arc(a, a)
+[pool-28-thread-2] DERIVING new statement arc(c, a)
+[pool-28-thread-1] DERIVING new statement arc(a, a)
+[pool-28-thread-2] DERIVED arc(c, a) = false
+[pool-28-thread-1] DERIVED arc(a, a) = false
+[pool-28-thread-3] START deriving arc(a, b)
+[pool-28-thread-3] DERIVING new statement arc(a, b)
+[pool-28-thread-2] START deriving arc(c, b)
+[pool-28-thread-2] DERIVING new statement arc(c, b)
+[pool-28-thread-1] START deriving arc(a, b)
+[pool-28-thread-1] DERIVING new statement arc(a, b)
+[pool-28-thread-3] DERIVED arc(a, b) = true
+[pool-28-thread-2] DERIVED arc(c, b) = false
+[pool-28-thread-1] DERIVED arc(a, b) = true
+[pool-28-thread-2] START deriving arc(c, c)
+pool-28-thread-3 COMPLETING arc(a, b) = true, interrupting 2 threads: [Thread[#91,pool-28-thread-1,5,main], Thread[#93,pool-28-thread-3,5,main]]
+[pool-28-thread-2] DERIVING new statement arc(c, c)
+  -> interrupting pool-28-thread-1
+[pool-28-thread-2] DERIVED arc(c, c) = false
+[pool-28-thread-3] START deriving reach(b, d)
+[pool-28-thread-3] DERIVING new statement reach(b, d)
+[pool-28-thread-2] START deriving arc(c, d)
+[pool-28-thread-2] DERIVING new statement arc(c, d)
+[pool-28-thread-3] START deriving arc(b, d)
+[pool-28-thread-4] START deriving reach(e, b)
+[pool-28-thread-4] DERIVING new statement reach(e, b)
+[pool-28-thread-2] DERIVED arc(c, d) = false
+[pool-28-thread-3] DERIVING new statement arc(b, d)
+[pool-28-thread-3] DERIVED arc(b, d) = false
+[pool-28-thread-4] START deriving arc(e, b)
+[pool-28-thread-4] DERIVING new statement arc(e, b)
+[pool-28-thread-4] DERIVED arc(e, b) = false
+[pool-28-thread-2] START deriving arc(c, e)
+[pool-28-thread-2] DERIVING new statement arc(c, e)
+[pool-28-thread-2] DERIVED arc(c, e) = false
+[pool-28-thread-4] START deriving arc(e, a)
+[pool-28-thread-4] DERIVING new statement arc(e, a)
+[pool-28-thread-4] DERIVED arc(e, a) = false
+[pool-28-thread-2] DERIVED reach(c, a) = false
+[pool-28-thread-3] START deriving arc(b, a)
+[pool-28-thread-4] START deriving arc(e, b)
+[pool-28-thread-4] DERIVING new statement arc(e, b)
+[pool-28-thread-3] DERIVING new statement arc(b, a)
+[pool-28-thread-4] DERIVED arc(e, b) = false
+[pool-28-thread-2] TOP-LEVEL marking failed: [arc(c, a), arc(c, c), arc(c, b), reach(c, a), arc(c, e), arc(c, d)]
+[pool-28-thread-4] START deriving arc(e, c)
+[pool-28-thread-3] DERIVED arc(b, a) = false
+[pool-28-thread-4] DERIVING new statement arc(e, c)
+pool-28-thread-2 COMPLETING arc(c, a) = false, interrupting 0 threads: []
+[pool-28-thread-4] DERIVED arc(e, c) = false
+pool-28-thread-1 SKIPPING complete for arc(a, b) (already set to true)
+[pool-28-thread-4] START deriving arc(e, d)
+pool-28-thread-2 COMPLETING arc(c, c) = false, interrupting 0 threads: []
+[pool-28-thread-4] DERIVING new statement arc(e, d)
+[pool-28-thread-1] START deriving reach(b, c)
+[pool-28-thread-1] DERIVING new statement reach(b, c)
+[pool-28-thread-4] DERIVED arc(e, d) = true
+pool-28-thread-2 COMPLETING arc(c, b) = false, interrupting 0 threads: []
+[pool-28-thread-3] START deriving arc(b, b)
+[pool-28-thread-3] DERIVING new statement arc(b, b)
+pool-28-thread-4 COMPLETING arc(e, d) = true, interrupting 1 threads: [Thread[#94,pool-28-thread-4,5,main]]
+[pool-28-thread-1] START deriving arc(b, c)
+[pool-28-thread-1] DERIVING new statement arc(b, c)
+[pool-28-thread-4] START deriving reach(d, b)
+[pool-28-thread-1] DERIVED arc(b, c) = true
+[pool-28-thread-4] DERIVING new statement reach(d, b)
+pool-28-thread-2 COMPLETING reach(c, a) = false, interrupting 1 threads: [Thread[#92,pool-28-thread-2,5,main]]
+[pool-28-thread-3] DERIVED arc(b, b) = false
+pool-28-thread-1 COMPLETING arc(b, c) = true, interrupting 1 threads: [Thread[#91,pool-28-thread-1,5,main]]
+[pool-28-thread-1] DERIVED reach(b, c) = true
+[pool-28-thread-4] START deriving arc(d, b)
+pool-28-thread-1 COMPLETING reach(b, c) = true, interrupting 1 threads: [Thread[#91,pool-28-thread-1,5,main]]
+[pool-28-thread-4] DERIVING new statement arc(d, b)
+[pool-28-thread-1] DERIVED reach(a, c) = true
+[pool-28-thread-4] DERIVED arc(d, b) = false
+pool-28-thread-2 COMPLETING arc(c, e) = false, interrupting 0 threads: []
+pool-28-thread-1 COMPLETING reach(a, c) = true, interrupting 1 threads: [Thread[#91,pool-28-thread-1,5,main]]
+[pool-28-thread-4] START deriving arc(d, a)
+[pool-28-thread-4] DERIVING new statement arc(d, a)
+[pool-28-thread-4] DERIVED arc(d, a) = false
+pool-28-thread-2 COMPLETING arc(c, d) = false, interrupting 0 threads: []
+[pool-28-thread-3] START deriving arc(b, c)
+[pool-28-thread-4] START deriving arc(d, b)
+[pool-28-thread-4] DERIVING new statement arc(d, b)
+[pool-28-thread-3] CACHED result for arc(b, c) = true
+[pool-28-thread-4] DERIVED arc(d, b) = false
+[pool-28-thread-3] START deriving reach(c, d)
+[pool-28-thread-4] START deriving arc(d, c)
+[pool-28-thread-4] DERIVING new statement arc(d, c)
+[pool-28-thread-5] START deriving reach(d, e)
+[pool-28-thread-4] DERIVED arc(d, c) = false
+[pool-28-thread-5] DERIVING new statement reach(d, e)
+[pool-28-thread-3] DERIVING new statement reach(c, d)
+[pool-28-thread-4] START deriving arc(d, d)
+[pool-28-thread-4] DERIVING new statement arc(d, d)
+[pool-28-thread-4] DERIVED arc(d, d) = false
+[pool-28-thread-5] START deriving arc(d, e)
+[pool-28-thread-5] DERIVING new statement arc(d, e)
+[pool-28-thread-4] START deriving arc(d, e)
+[pool-28-thread-4] DERIVING new statement arc(d, e)
+[pool-28-thread-5] DERIVED arc(d, e) = true
+[pool-28-thread-4] DERIVED arc(d, e) = true
+[pool-28-thread-6] START deriving reach(e, d)
+[pool-28-thread-6] DERIVING new statement reach(e, d)
+pool-28-thread-5 COMPLETING arc(d, e) = true, interrupting 2 threads: [Thread[#94,pool-28-thread-4,5,main], Thread[#95,pool-28-thread-5,5,main]]
+  -> interrupting pool-28-thread-4
+[pool-28-thread-6] START deriving arc(e, d)
+[pool-28-thread-6] CACHED result for arc(e, d) = true
+[pool-28-thread-6] DERIVED reach(e, d) = true
+pool-28-thread-6 COMPLETING reach(e, d) = true, interrupting 1 threads: [Thread[#96,pool-28-thread-6,5,main]]
+[pool-28-thread-5] DERIVED reach(d, e) = true
+pool-28-thread-4 SKIPPING complete for arc(d, e) (already set to true)
+[pool-28-thread-3] START deriving arc(c, d)
+[pool-28-thread-3] CACHED result for arc(c, d) = false
+[pool-28-thread-3] START deriving arc(c, a)
+[pool-28-thread-3] CACHED result for arc(c, a) = false
+[pool-28-thread-4] CYCLE detected for reach(e, b)
+pool-28-thread-5 COMPLETING reach(d, e) = true, interrupting 1 threads: [Thread[#95,pool-28-thread-5,5,main]]
+[pool-28-thread-3] START deriving arc(c, b)
+[pool-28-thread-3] CACHED result for arc(c, b) = false
+[pool-28-thread-4] DERIVED reach(d, b) = false
+[pool-28-thread-3] START deriving arc(c, c)
+[pool-28-thread-3] CACHED result for arc(c, c) = false
+[pool-28-thread-3] START deriving arc(c, d)
+[pool-28-thread-3] CACHED result for arc(c, d) = false
+[pool-28-thread-3] START deriving arc(c, e)
+[pool-28-thread-3] CACHED result for arc(c, e) = false
+[pool-28-thread-3] DERIVED reach(c, d) = false
+[pool-28-thread-4] START deriving arc(e, e)
+[pool-28-thread-3] START deriving arc(b, d)
+[pool-28-thread-3] DERIVING new statement arc(b, d)
+[pool-28-thread-4] DERIVING new statement arc(e, e)
+[pool-28-thread-3] DERIVED arc(b, d) = false
+[pool-28-thread-3] START deriving arc(b, e)
+[pool-28-thread-3] DERIVING new statement arc(b, e)
+[pool-28-thread-3] DERIVED arc(b, e) = false
+[pool-28-thread-4] DERIVED arc(e, e) = false
+[pool-28-thread-3] DERIVED reach(b, d) = false
+[pool-28-thread-3] START deriving arc(a, c)
+[pool-28-thread-3] DERIVING new statement arc(a, c)
+[pool-28-thread-4] DERIVED reach(e, b) = false
+[pool-28-thread-3] DERIVED arc(a, c) = false
+[pool-28-thread-3] START deriving arc(a, d)
+[pool-28-thread-3] DERIVING new statement arc(a, d)
+[pool-28-thread-3] DERIVED arc(a, d) = false
+[pool-28-thread-4] TOP-LEVEL marking failed: [arc(e, c), arc(d, b), arc(e, b), arc(d, a), arc(d, d), arc(e, e), arc(d, c), arc(e, a), reach(d, b), reach(e, b)]
+[pool-28-thread-3] START deriving arc(a, e)
+[pool-28-thread-3] DERIVING new statement arc(a, e)
+[pool-28-thread-3] DERIVED arc(a, e) = false
+[pool-28-thread-3] DERIVED reach(a, d) = false
+[pool-28-thread-3] TOP-LEVEL marking failed: [arc(a, a), arc(b, b), arc(b, a), reach(a, d), reach(b, d), reach(c, d), arc(b, d), arc(a, c), arc(a, e), arc(a, d), arc(b, e)]
+pool-28-thread-4 COMPLETING arc(e, c) = false, interrupting 0 threads: []
+pool-28-thread-3 COMPLETING arc(a, a) = false, interrupting 0 threads: []
+pool-28-thread-3 COMPLETING arc(b, b) = false, interrupting 0 threads: []
+pool-28-thread-3 COMPLETING arc(b, a) = false, interrupting 0 threads: []
+pool-28-thread-3 COMPLETING reach(a, d) = false, interrupting 1 threads: [Thread[#93,pool-28-thread-3,5,main]]
+pool-28-thread-4 COMPLETING arc(d, b) = false, interrupting 0 threads: []
+pool-28-thread-3 COMPLETING reach(b, d) = false, interrupting 0 threads: []
+pool-28-thread-3 COMPLETING reach(c, d) = false, interrupting 0 threads: []
+pool-28-thread-3 COMPLETING arc(b, d) = false, interrupting 0 threads: []
+pool-28-thread-3 COMPLETING arc(a, c) = false, interrupting 0 threads: []
+pool-28-thread-4 COMPLETING arc(e, b) = false, interrupting 0 threads: []
+pool-28-thread-3 COMPLETING arc(a, e) = false, interrupting 0 threads: []
+pool-28-thread-3 COMPLETING arc(a, d) = false, interrupting 0 threads: []
+pool-28-thread-3 COMPLETING arc(b, e) = false, interrupting 0 threads: []
+pool-28-thread-4 COMPLETING arc(d, a) = false, interrupting 0 threads: []
+pool-28-thread-4 COMPLETING arc(d, d) = false, interrupting 0 threads: []
+pool-28-thread-4 COMPLETING arc(e, e) = false, interrupting 0 threads: []
+pool-28-thread-4 COMPLETING arc(d, c) = false, interrupting 0 threads: []
+pool-28-thread-4 COMPLETING arc(e, a) = false, interrupting 0 threads: []
+pool-28-thread-4 COMPLETING reach(d, b) = false, interrupting 0 threads: []
+pool-28-thread-4 COMPLETING reach(e, b) = false, interrupting 1 threads: [Thread[#94,pool-28-thread-4,5,main]]
+]]></system-out>
+  </testcase>
+</testsuite>
